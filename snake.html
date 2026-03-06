@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Snake Game</title>
+<link rel="stylesheet" href="snake.css">
+</head>
+
+<body>
+<a href="index.html"><button>home</button></a>
+<h2>🐍 Snake Game</h2>
+<div id="score">Score: 0</div>
+
+<div class="game-board"></div>
+
+<button onclick="restartGame()">Restart</button>
+
+<!-- Mobile Controls -->
+<div class="mobile-controls">
+  <button onclick="setDirection('up')">⬆</button><br>
+  <button onclick="setDirection('left')">⬅</button>
+  <button onclick="setDirection('down')">⬇</button>
+  <button onclick="setDirection('right')">➡</button>
+</div>
+
+<script src="snake.js">
+</script>
+
+</body>
+</html>

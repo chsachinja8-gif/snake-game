@@ -1,0 +1,61 @@
+body {
+    text-align: center;
+  font-family: Arial, sans-serif;
+    background: #111;
+  color: white;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(20, 20px);
+  grid-template-rows: repeat(20, 20px);
+  gap: 1px;
+  width: max-content;
+  margin: 20px auto;
+  background: #333;
+}
+
+.cell {
+  width: 20px;
+  height: 20px;
+  background: #222;
+}
+
+.snake {
+  background: limegreen;
+}
+
+.food {
+  background: red;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.mobile-controls {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.mobile-controls button {
+  font-size: 22px;
+  margin: 5px;
+  padding: 10px 15px;
+  border-radius: 8px;
+}
+
+/* Hide controls on desktop */
+@media (min-width: 768px) {
+  .mobile-controls {
+    display: none;
+  }
+}
+
+/* Responsive board */
+@media (max-width: 500px) {
+  .game-board {
+    transform: scale(0.8);
+  }
+}
